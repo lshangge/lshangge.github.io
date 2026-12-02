@@ -340,6 +340,15 @@ footer {
 
 footer p { margin-bottom: 0; }
 
+.visitor-map {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 0 8px;
+  text-align: center;
+}
+
+.visitor-map img { display: block; width: 100%; height: auto; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
